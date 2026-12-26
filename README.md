@@ -9,10 +9,6 @@
 ![NCCL](https://img.shields.io/badge/-NCCL-76B900?style=flat&logo=nvidia&logoColor=white)&nbsp;
 ![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux&logoColor=white)
 
-| | |
-| :---: | :---: |
-| ![N3rv3rM1nd's GitHub stats](https://github-readme-stats.vercel.app/api?username=N3rv3rM1nd&show_icons=true&theme=tokyonight) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=N3rv3rM1nd&theme=tokyonight&layout=compact) |
-
 </div>
 
 <br/>
