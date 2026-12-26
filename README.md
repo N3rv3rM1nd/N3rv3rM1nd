@@ -2,7 +2,7 @@
 
 ![](assets/header_wave.svg)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Jiarui+He+(N3rv3rM1nd);AI+Infra+%C2%B7+Triton+MoE+Kernels+%C2%B7+vLLM+%C2%B7+NCCL+EP;Crime+Coefficient%3A+0.000+%E2%80%94+Bitwise+Deterministic)](https://github.com/N3rv3rM1nd)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+N3rv3rM1nd;AI+Infra+%C2%B7+Triton+MoE+Kernels+%C2%B7+vLLM+%C2%B7+NCCL+EP;Crime+Coefficient%3A+0.000+%E2%80%94+Bitwise+Deterministic)](https://github.com/N3rv3rM1nd)
 
 <!-- Core Stack Badges -->
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)&nbsp;
@@ -20,7 +20,7 @@
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
-| ![Jiarui He's GitHub stats](https://github-readme-stats.vercel.app/api?username=N3rv3rM1nd&show_icons=true&theme=tokyonight) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=N3rv3rM1nd&theme=tokyonight&layout=compact) |
+| ![N3rv3rM1nd's GitHub stats](https://github-readme-stats.vercel.app/api?username=N3rv3rM1nd&show_icons=true&theme=tokyonight) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=N3rv3rM1nd&theme=tokyonight&layout=compact) |
 
 </div>
 
@@ -30,7 +30,7 @@
 
 | <p align="left">About me</p> |
 | :--- |
-| 📛 **Name**: Jiarui He (何佳瑞) |
+| 📛 **Name**: N3rv3rM1nd |
 | 📍 **Location**: China |
 | 🏫 **Education**: Jilin University (M.S. Candidate) |
 | 🎓 **Major**: Artificial Intelligence |
